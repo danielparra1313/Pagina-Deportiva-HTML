@@ -1,0 +1,272 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+.encabezado{
+    width: 100%;
+    background: linear-gradient(blue,gray,blue);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid #d4af3f;
+}
+
+.encabezado h1{
+    margin-bottom: 10px;
+    font-size: 2.5em;
+}
+
+.encabezado img{
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.encabezado p{
+    font-style: italic;
+    margin-top: 10px;
+}
+
+.encabezado img:hover{
+    transform: rotate(360deg);
+    transition: transform 0.5s;
+}
+
+.menu{
+    background: gray;
+    width: 100%;
+    justify-content: center;
+}
+
+.menu ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    padding: 15px;
+}
+
+.menu li{
+    padding: 10px;
+    list-style: none;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #ffa500;
+}
+
+main{
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+section{
+    background: white;
+    margin: 20px 0;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+section h2{
+    color: #1a3d7c;
+    border-bottom: 2px solid #d4ac37;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+section h3{
+    color: #2c5282;
+    margin: 15px 0 10px 0;
+}
+
+article{
+    background: #f8f9fa;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 4px solid #d4af37;
+    border-radius: 4px;
+}
+
+article h3{
+    color: #1a3d7c;
+}
+
+article p{
+    margin-bottom: 10px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+table th{
+    background-color: #1a3d7c;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+table td{
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+table tr:hover{
+    background-color: #e6f7ff;
+}
+
+section img{
+    margin: 10px;
+    border-radius: 8px;
+    border: 3px solid #1a3d7c;
+    transition: transform 0.3s;
+}
+
+section img:hover{
+    transform: scale(1.05);
+}
+
+iframe{
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+form{
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+fieldset{
+    border: 2px solid #1a3d7c;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+legend{
+    color: #1a3d7c;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+label{
+    display: block;
+    font-weight: bold;
+    color: #2c5282;
+}
+
+input[type="text"]
+input[type="email"]
+input[type="tel"]
+select,
+textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+input[type="submit"]
+input[type="reset"] {
+    background-color: #1a3d7c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+    transition: background-color 0.3s;
+}
+
+input[type="reset"] {
+    background-color: #6c757d;
+}
+
+input[type="submit"]:hover {
+    background-color: #153601;
+}
+
+input[type="reset"]:hover {
+    background-color: #545b62;
+}
+
+footer{
+    background-color: #1a3d7c;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+footer section{
+    display: flex;
+    justify-content: center;
+    background-color: #1a3d7c;
+}
+
+footer div{
+    margin: 0 auto 20px auto;
+    text-align: center;
+}
+
+footer div{
+    margin: 0 auto 20px auto;
+    text-align: center;
+}
+
+footer h3{
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+footer ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+footer li{
+    margin: 0 15px;
+}
+
+footer a{
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer a:hover{
+    color: #d4af37;
+    text-decoration: underline;
+}
+
+a{
+    color: #1a3d7c;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover{
+    color: #d4af37;
+    text-decoration: underline;
+}
